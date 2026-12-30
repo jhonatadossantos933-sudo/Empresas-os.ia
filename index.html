@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a25"><title>EMPRESA OS</title><link rel="stylesheet" href="style.css">
+</head><body><main class="app">
+<header class="topbar"><div class="brand-mark">EO</div><div class="brand-copy"><h1>EMPRESA OS</h1><p>Central de inteligência empresarial</p></div><span class="status"><i></i> Protótipo v0.4.1</span></header>
+<section class="welcome"><p class="eyebrow">ASSISTENTE EMPRESARIAL</p><h2>Vamos melhorar os resultados da sua empresa.</h2><p>Conte o que está acontecendo. Vou investigar o contexto antes de recomendar ações.</p></section>
+<section class="chat-panel"><div class="chat-heading"><div><strong>Conversa de diagnóstico</strong><small>Quando publicado, as respostas virão da OpenAI API.</small></div><button id="clearBtn" class="text-button" type="button">Nova conversa</button></div>
+<div id="messages" class="messages" aria-live="polite"></div><form id="chatForm" class="composer"><label class="sr-only" for="messageInput">Digite sua mensagem</label><textarea id="messageInput" rows="1" maxlength="4000" placeholder="Descreva um problema da sua empresa..." required></textarea><button id="sendBtn" class="send-button" type="submit">➤</button></form>
+<p id="notice" class="privacy-note">Não informe senhas, dados bancários ou informações pessoais desnecessárias.</p></section>
+<section class="quick-actions"><p class="eyebrow">EXEMPLOS PARA COMEÇAR</p><div class="suggestions"><button data-prompt="Estou perdendo clientes.">Estou perdendo clientes</button><button data-prompt="Demoro muito para responder aos clientes.">Demoro para responder</button><button data-prompt="Tenho dificuldade para acompanhar os orçamentos enviados.">Não acompanho orçamentos</button><button data-prompt="Quero conseguir mais clientes para minha empresa.">Quero mais clientes</button></div></section>
+<footer>EMPRESA OS · Módulo 1 · Versão 0.4.1</footer></main><script src="script.js"></script></body></html>
